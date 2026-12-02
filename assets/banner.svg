@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-label="Henrique Giacomel — Estudante de Ciência da Computação e desenvolvedor em formação">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Henrique Giacomel — Ciência da Computação, Desenvolvimento de Software e Infraestrutura de Redes">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B0F17" />
       <stop offset="55%" stop-color="#0F1624" />
       <stop offset="100%" stop-color="#0D1117" />
     </linearGradient>
-    <radialGradient id="glow" cx="82%" cy="45%" r="42%">
+    <radialGradient id="glow" cx="82%" cy="48%" r="44%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
       <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="65%" stop-color="#58A6FF" stop-opacity="0.5" />
+      <stop offset="65%" stop-color="#58A6FF" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
@@ -28,8 +28,8 @@
     <rect width="1200" height="260" fill="url(#grid)" />
     <rect width="1200" height="260" fill="url(#glow)" />
 
-    <!-- Subtle geometric wireframe (3D cube & nodes) on the right -->
-    <g transform="translate(930, 130)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle geometric wireframe (3D cube + routed nodes) -->
+    <g transform="translate(945, 130)" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <!-- Outer isometric hexagon -->
       <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" />
       <!-- Inner cube edges -->
@@ -41,37 +41,39 @@
       <line x1="0" y1="0" x2="0" y2="42" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="1" />
       <line x1="0" y1="0" x2="36" y2="-21" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="1" />
       <line x1="0" y1="0" x2="-36" y2="-21" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="1" />
-      <!-- Diagonal connection lines -->
-      <line x1="-140" y1="55" x2="-68" y2="39" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 4" />
-      <line x1="68" y1="-39" x2="150" y2="-62" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 4" />
+      <!-- Network link dashed extensions -->
+      <line x1="-132" y1="54" x2="-68" y2="39" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 4" />
+      <line x1="68" y1="-39" x2="142" y2="-60" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 4" />
+      <circle cx="-132" cy="54" r="2.5" fill="#38BDF8" fill-opacity="0.55" />
+      <circle cx="142" cy="-60" r="2.5" fill="#38BDF8" fill-opacity="0.55" />
       <!-- Vertices -->
-      <circle cx="0" cy="-78" r="3" fill="#38BDF8" fill-opacity="0.7" />
-      <circle cx="68" cy="-39" r="2.5" fill="#58A6FF" fill-opacity="0.6" />
-      <circle cx="68" cy="39" r="3" fill="#38BDF8" fill-opacity="0.7" />
-      <circle cx="0" cy="78" r="2.5" fill="#58A6FF" fill-opacity="0.6" />
-      <circle cx="-68" cy="39" r="3" fill="#38BDF8" fill-opacity="0.7" />
-      <circle cx="-68" cy="-39" r="2.5" fill="#58A6FF" fill-opacity="0.6" />
-      <circle cx="0" cy="0" r="3.5" fill="#E6EDF3" fill-opacity="0.9" />
+      <circle cx="0" cy="-78" r="3" fill="#38BDF8" fill-opacity="0.72" />
+      <circle cx="68" cy="-39" r="2.5" fill="#58A6FF" fill-opacity="0.62" />
+      <circle cx="68" cy="39" r="3" fill="#38BDF8" fill-opacity="0.72" />
+      <circle cx="0" cy="78" r="2.5" fill="#58A6FF" fill-opacity="0.62" />
+      <circle cx="-68" cy="39" r="3" fill="#38BDF8" fill-opacity="0.72" />
+      <circle cx="-68" cy="-39" r="2.5" fill="#58A6FF" fill-opacity="0.62" />
+      <circle cx="0" cy="0" r="3.5" fill="#E6EDF3" fill-opacity="0.92" />
     </g>
 
     <!-- Left content block -->
     <g transform="translate(64, 0)">
-      <text x="0" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.4" fill="#38BDF8">
+      <text x="0" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.4" fill="#38BDF8">
         CIÊNCIA DA COMPUTAÇÃO · URI
       </text>
 
-      <text x="0" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">
+      <text x="0" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8" fill="#F0F6FC">
         Henrique Giacomel
       </text>
 
-      <rect x="0" y="152" width="320" height="2" rx="1" fill="url(#accentLine)" />
+      <rect x="0" y="148" width="380" height="2" rx="1" fill="url(#accentLine)" />
 
-      <text x="0" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#94A3B8">
-        Estudante de Ciência da Computação e desenvolvedor em formação
+      <text x="0" y="183" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#94A3B8">
+        Desenvolvimento de software, computação gráfica e infraestrutura de redes
       </text>
 
-      <text x="0" y="218" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#64748B">
-        C++  ·  Java  ·  C#  ·  OpenGL  ·  JavaFX  ·  .NET MAUI
+      <text x="0" y="216" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#7D8590">
+        C++  ·  Java  ·  C#  ·  OpenGL  ·  JavaFX  ·  .NET MAUI  ·  IPv4/IPv6  ·  Linux/BSD
       </text>
     </g>
   </g>
